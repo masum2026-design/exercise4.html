@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>School Festival Survey</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Arial", sans-serif;
+
+    /* Background image */
+    background: url("bg.jpg") no-repeat center center/cover;
+
+    /* Slight blur for depth */
+    backdrop-filter: blur(2px);
+  }
+
+  .card {
+    width: 450px;
+    margin: 60px auto;
+    padding: 30px;
+
+    /* Glass 3D effect */
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+
+    /* Shadow */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  }
+
+  h2 {
+    text-align: center;
+    color: white;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.5);
+  }
+
+  label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+  }
+
+  input[type="text"],
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  }
+
+  input[type="radio"],
+  input[type="checkbox"] {
+    margin-right: 5px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+
+    /* 3D gradient button */
+    background: linear-gradient(135deg, #4a90e2, #007aff);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  }
+</style>
+
+</head>
+<body>
+
+<h2>School Festival Survey Form</h2>
+
+<div class="card">
+
+<form action="thankyou.html" method="get">
+
+  <!-- Name -->
+  <div>
+    <label>Name:</label><br>
+    <input type="text" name="name" required>
+  </div>
+
+  <!-- Gender -->
+  <div>
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+  </div>
+
+  <!-- Country -->
+  <div>
+    <label>Country:</label><br>
+    <select name="country" required>
+      <option value="">Select your country</option>
+      <option value="Japan">Japan</option>
+      <option value="Bangladesh">Bangladesh</option>
+      <option value="India">India</option>
+      <option value="Nepal">Nepal</option>
+      <option value="Other">Other</option>
+    </select>
+  </div>
+
+  <!-- Interests -->
+  <div>
+    <label>Interests:</label><br>
+    <input type="checkbox" name="interest" value="Music"> Music
+    <input type="checkbox" name="interest" value="Food"> Food
+    <input type="checkbox" name="interest" value="Games"> Games
+    <input type="checkbox" name="interest" value="Dance"> Dance
+  </div>
+
+  <!-- Submit -->
+  <div>
+    <button type="submit">Submit</button>
+  </div>
+
+</form>
+
+</div>
+
+</body>
+</html>
